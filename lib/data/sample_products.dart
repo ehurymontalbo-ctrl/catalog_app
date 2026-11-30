@@ -1,0 +1,68 @@
+import '../models/product.dart';
+
+const List<Product> sampleProducts = [
+  Product(
+    id: '1',
+    name: 'Brembo Brake Pad Set',
+    price: 4750.99,
+    category: 'Brakes',
+    imagePath: 'assets/images/item1.jpg',
+    description: 'Ceramic brake pads for quiet, reliable stopping power.',
+  ),
+  Product(
+    id: '2',
+    name: 'Oil Filter',
+    price: 300.50,
+    category: 'Engine',
+    imagePath: 'assets/images/item2.jpg',
+    description: 'High-flow oil filter that traps dirt and keeps the engine clean.',
+  ),
+  Product(
+    id: '3',
+    name: 'Bosch Spark Plug Set',
+    price: 350.75,
+    category: 'Engine',
+    imagePath: 'assets/images/item3.jpg',
+    description: 'Set of four iridium spark plugs for smooth ignition.',
+  ),
+  Product(
+    id: '4',
+    name: 'Amaron Ro 2SM Car Battery',
+    price: 7500.00,
+    category: 'Electrical',
+    imagePath: 'assets/images/item4.jpg',
+    description: 'Strong cold-start power.',
+  ),
+  Product(
+    id: '5',
+    name: 'Orion LED Headlight Bulbs',
+    price: 3499.99,
+    category: 'Lighting',
+    imagePath: 'assets/images/item5.jpg',
+    description: 'Bright white LED bulbs that are easy to install.',
+  ),
+  Product(
+    id: '6',
+    name: 'King Drag Mushroom Air Filter',
+    price: 250.25,
+    category: 'Engine',
+    imagePath: 'assets/images/item6.jpg',
+    description: 'Improves airflow and fuel economy.',
+  ),
+  Product(
+    id: '7',
+    name: 'Shock Absorber',
+    price: 111170.80,
+    category: 'Suspension',
+    imagePath: 'assets/images/item7.jpg',
+    description: 'Gas-charged shock absorber for a smoother, steadier ride.',
+  ),
+  Product(
+    id: '8',
+    name: 'Bosch Wiper Blades',
+    price: 350.40,
+    category: 'Accessories',
+    imagePath: 'assets/images/item8.jpg',
+    description: 'All-season wiper blades that clear the windshield streak-free.',
+  ),
+];
